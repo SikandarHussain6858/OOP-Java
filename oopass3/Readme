@@ -1,0 +1,30 @@
+# OOP Assignment 3
+
+This project is part of the Object-Oriented Programming (OOP) course. It demonstrates key OOP principles such as encapsulation, inheritance, polymorphism, and abstraction.
+
+## Project Structure
+
+- **Source Code**: The main Java files implementing the assignment requirements.
+- **Documentation**: This README file and any additional documentation explaining the project.
+
+## Features
+
+- Implementation of OOP concepts.
+- Modular and reusable code.
+- Clear and concise structure.
+
+## How to Run
+
+1. Compile the Java files using `javac`:
+    ```
+    javac *.java
+    ```
+2. Run the main program:
+    ```
+    java MainClassName
+    ```
+
+
+Done By:
+Muhammad Sikandar Hussain 
+CMS ID : 502808

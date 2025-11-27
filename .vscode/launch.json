@@ -1,0 +1,507 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "OnlineShoppingSystem",
+      "request": "launch",
+      "mainClass": "LongQuestions.OnlineShoppingSystem",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "HMPS",
+      "request": "launch",
+      "mainClass": "LongQuestions.HMPS",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Deserialization",
+      "request": "launch",
+      "mainClass": "serialization.Deserialization",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Objserialization",
+      "request": "launch",
+      "mainClass": "serialization.Objserialization",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "writing2",
+      "request": "launch",
+      "mainClass": "filehandling.writing2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "writing",
+      "request": "launch",
+      "mainClass": "filehandling.writing",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "gui1",
+      "request": "launch",
+      "mainClass": "GUI.gui1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "practiceq1",
+      "request": "launch",
+      "mainClass": "practiceq1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Test5",
+      "request": "launch",
+      "mainClass": "Test5",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Test1",
+      "request": "launch",
+      "mainClass": "Test1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "arithmatic",
+      "request": "launch",
+      "mainClass": "ExceptionHandling.arithmatic",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "AnimalShelterManagementSystem.Main",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "filehandling",
+      "request": "launch",
+      "mainClass": "filehandling",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "practice",
+      "request": "launch",
+      "mainClass": "practice",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task1",
+      "request": "launch",
+      "mainClass": "lab12.task1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "openendedlab.Main",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "addition",
+      "request": "launch",
+      "mainClass": "practice.addition",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "oopass3.Main",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "test",
+      "request": "launch",
+      "mainClass": "test",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "project.Main",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "main",
+      "request": "launch",
+      "mainClass": "project.main",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "enrollmentsystem",
+      "request": "launch",
+      "mainClass": "lab10.enrollmentsystem",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "empmanagmentsystem",
+      "request": "launch",
+      "mainClass": "lab10.empmanagmentsystem",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "bankingsystem",
+      "request": "launch",
+      "mainClass": "lab10.bankingsystem",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task2",
+      "request": "launch",
+      "mainClass": "lab10.task2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task1",
+      "request": "launch",
+      "mainClass": "lab10.task1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Hospitalsystem",
+      "request": "launch",
+      "mainClass": "Hospitalsystem",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Hospital",
+      "request": "launch",
+      "mainClass": "Hospital",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "HospitalApp",
+      "request": "launch",
+      "mainClass": "HospitalApp",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "HospitalApp",
+      "request": "launch",
+      "mainClass": "lab9.HospitalApp",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "healthcaresystem",
+      "request": "launch",
+      "mainClass": "lab9.healthcaresystem",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "ass2",
+      "request": "launch",
+      "mainClass": "oop_assignment_1.ass2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "HealthCareSystem",
+      "request": "launch",
+      "mainClass": "oop_assignment_1.HealthCareSystem",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task1",
+      "request": "launch",
+      "mainClass": "lab8.task1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "arraymanipulation",
+      "request": "launch",
+      "mainClass": "practice.arraymanipulation",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "ShapeTest",
+      "request": "launch",
+      "mainClass": "lab7.ShapeTest",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task2",
+      "request": "launch",
+      "mainClass": "lab7.task2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Task1",
+      "request": "launch",
+      "mainClass": "lab7.Task1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "HealthCareSystem",
+      "request": "launch",
+      "mainClass": "HealthCareSystem",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "question4",
+      "request": "launch",
+      "mainClass": "practice.question4",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "uestion3",
+      "request": "launch",
+      "mainClass": "practice.uestion3",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "question3",
+      "request": "launch",
+      "mainClass": "practice.question3",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "question2",
+      "request": "launch",
+      "mainClass": "practice.question2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "inheritence",
+      "request": "launch",
+      "mainClass": "practice.inheritence",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task2",
+      "request": "launch",
+      "mainClass": "lab6.task2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task1",
+      "request": "launch",
+      "mainClass": "lab6.task1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "scop",
+      "request": "launch",
+      "mainClass": "practice.scop",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "lec",
+      "request": "launch",
+      "mainClass": "practice.lec",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task7",
+      "request": "launch",
+      "mainClass": "lab5.task7",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task6",
+      "request": "launch",
+      "mainClass": "lab5.task6",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "StopWatch",
+      "request": "launch",
+      "mainClass": "lab5.StopWatch",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task5",
+      "request": "launch",
+      "mainClass": "lab5.task5",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "Task4",
+      "request": "launch",
+      "mainClass": "lab5.Task4",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task4",
+      "request": "launch",
+      "mainClass": "lab5.task4",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task3",
+      "request": "launch",
+      "mainClass": "lab5.task3",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task2",
+      "request": "launch",
+      "mainClass": "lab5.task2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task1",
+      "request": "launch",
+      "mainClass": "lab5.task1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "RCP",
+      "request": "launch",
+      "mainClass": "practice.RCP",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "prac2",
+      "request": "launch",
+      "mainClass": "practice.prac2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "pract",
+      "request": "launch",
+      "mainClass": "oop.pract",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "lec1",
+      "request": "launch",
+      "mainClass": "oop.lec1",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task7",
+      "request": "launch",
+      "mainClass": "lab4.task7",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task6",
+      "request": "launch",
+      "mainClass": "lab4.task6",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task5",
+      "request": "launch",
+      "mainClass": "lab4.task5",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task4",
+      "request": "launch",
+      "mainClass": "lab4.task4",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task3",
+      "request": "launch",
+      "mainClass": "lab4.task3",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task2",
+      "request": "launch",
+      "mainClass": "lab4.task2",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "type": "java",
+      "name": "task3",
+      "request": "launch",
+      "mainClass": "lab3.task3",
+      "projectName": "java_72e8cc1b"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": ".",
+      "program": "build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

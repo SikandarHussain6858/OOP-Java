@@ -1,0 +1,3 @@
+Rollno, Name, Marks
+101,Ali,88
+102,Ahmed,90

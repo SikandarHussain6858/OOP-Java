@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "test",
+            "request": "launch",
+            "mainClass": "test",
+            "projectName": "project_367c0925",
+            "vmArgs": "--module-path \"C:/Users/ZC/Downloads/openjfx-24.0.1_windows-x64_bin-sdk/javafx-sdk-24.0.1/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Run JavaFX test",
+            "request": "launch",
+            "mainClass": "test",
+            "projectName": "project_367c0925",
+            "vmArgs": "--module-path \"C:/programfiles/java/openjfx-24.0.1_windows-x64_bin-sdk/javafx-sdk-24.0.1/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+  }
+  
